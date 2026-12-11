@@ -30,7 +30,7 @@ outdated. Please make sure you read the files before executing them, and check t
   ``reverse-proxy-examples/nginx``
 * Make sure you serve all requests for the `/static/` and `/media/` paths (when `debug=false`). See [installation](https://docs.pretalx.org/administrator/installation/#step-7-ssl) for more information
 * Optional: Some of the Gunicorn parameters can be adjusted via environment variables:
-  * To adjust the number of [Gunicorn workers](https://docs.gunicorn.org/en/stable/settings.html#workers), provide
+  * To adjust the number of [Gunicorn workers](https://gunicorn.org/reference/settings/#workers), provide
   the container with `GUNICORN_WORKERS` environment variable.
   * `GUNICORN_MAX_REQUESTS` and `GUNICORN_MAX_REQUESTS_JITTER` to configure the requests a worker instance will process before restarting.
   * `GUNICORN_FORWARDED_ALLOW_IPS` lets you specify which IPs to trust (i.e. which reverse proxies' `X-Forwarded-*` headers can be used to infer connection security).
